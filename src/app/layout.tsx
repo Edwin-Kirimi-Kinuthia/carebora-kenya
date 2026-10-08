@@ -139,6 +139,15 @@ export default function RootLayout({
       "@type": "Country",
       name: "Kenya",
     },
+    // Our telehealth platform, on its own site. Declared here as well as linked
+    // in the page, so search engines treat the two sites as one organisation.
+    subOrganization: {
+      "@type": "MedicalOrganization",
+      name: "Care Bora Telehealth",
+      url: "https://app.carebora.co.ke",
+      description:
+        "Online consultations with licence-checked doctors, sick-off sheets, home visits and an ambulance line, paid for with M-Pesa.",
+    },
     knowsAbout: [
       "Community Health",
       "Youth Health Advocacy",

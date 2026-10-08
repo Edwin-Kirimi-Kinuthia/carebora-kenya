@@ -15,6 +15,9 @@ const navLinks = [
   { href: "/team", label: "Team" },
 ];
 
+/** Our telehealth platform lives on its own site, so this is a plain external link. */
+const TELEHEALTH = { href: "https://app.carebora.co.ke", label: "Telehealth" };
+
 export default function Navbar() {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -103,6 +106,14 @@ export default function Navbar() {
                 </Link>
               );
             })}
+            <a
+              href={TELEHEALTH.href}
+              className={`relative px-4 py-2 rounded-full text-sm font-semibold transition-all duration-200 ${
+                scrolled || !isHome ? "text-gray-600 hover:text-kenya-green" : "text-white/80 hover:text-white"
+              }`}
+            >
+              {TELEHEALTH.label}
+            </a>
             <Link
               href="/contact"
               className="ml-4 px-6 py-2.5 rounded-full bg-kenya-gold text-white text-sm font-bold shadow-lg hover:shadow-kenya-gold/40 hover:bg-amber-600 transition-all duration-200 hover:-translate-y-0.5"
@@ -151,6 +162,12 @@ export default function Navbar() {
                   {link.label}
                 </Link>
               ))}
+              <a
+                href={TELEHEALTH.href}
+                className="flex items-center px-4 py-3 rounded-xl font-semibold text-gray-700 hover:bg-gray-50 hover:text-kenya-green transition-colors"
+              >
+                {TELEHEALTH.label}
+              </a>
               <Link
                 href="/contact"
                 onClick={() => setOpen(false)}

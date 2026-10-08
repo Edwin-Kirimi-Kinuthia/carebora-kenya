@@ -86,6 +86,8 @@ const pillars = [
         icon: Microscope,
         title: "Digital Health Solutions",
         desc: "Technology-driven tools for health data collection, telemedicine, and mHealth.",
+        href: "https://app.carebora.co.ke",
+        cta: "Visit Care Bora Telehealth",
       },
     ],
   },
@@ -309,6 +311,14 @@ export default function ProgramsPage() {
                               </div>
                               <h4 className="font-bold text-kenya-dark text-sm mb-2">{prog.title}</h4>
                               <p className="text-gray-500 text-xs leading-relaxed">{prog.desc}</p>
+                              {"href" in prog && prog.href && (
+                                <a
+                                  href={prog.href}
+                                  className="mt-3 inline-block text-xs font-bold text-kenya-green hover:underline"
+                                >
+                                  {prog.cta} →
+                                </a>
+                              )}
                             </div>
                           ))}
                         </div>

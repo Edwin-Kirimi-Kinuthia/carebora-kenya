@@ -8,6 +8,7 @@ const footerLinks = {
     { label: "Our Team", href: "/team" },
     { label: "Programs", href: "/programs" },
     { label: "Impact", href: "/impact" },
+    { label: "Care Bora Telehealth", href: "https://app.carebora.co.ke" },
   ],
   "Get Involved": [
     { label: "Volunteer", href: "/contact" },
@@ -112,12 +113,21 @@ export default function Footer() {
               <ul className="space-y-3">
                 {links.map((link) => (
                   <li key={link.label}>
-                    <Link
-                      href={link.href}
-                      className="text-gray-400 hover:text-kenya-gold text-sm transition-colors duration-200"
-                    >
-                      {link.label}
-                    </Link>
+                    {link.href.startsWith("http") ? (
+                      <a
+                        href={link.href}
+                        className="text-gray-400 hover:text-kenya-gold text-sm transition-colors duration-200"
+                      >
+                        {link.label}
+                      </a>
+                    ) : (
+                      <Link
+                        href={link.href}
+                        className="text-gray-400 hover:text-kenya-gold text-sm transition-colors duration-200"
+                      >
+                        {link.label}
+                      </Link>
+                    )}
                   </li>
                 ))}
               </ul>

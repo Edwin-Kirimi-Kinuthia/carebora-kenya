@@ -517,6 +517,31 @@ export default function Home() {
         </div>
       </section>
 
+      {/* ══ TELEHEALTH PLATFORM ══════════════════════════════════ */}
+      <section className="py-16 bg-white">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="rounded-3xl border border-kenya-green/20 bg-kenya-green-light p-8 sm:p-10 flex flex-col md:flex-row md:items-center gap-6 md:gap-10">
+            <div className="flex-1">
+              <p className="text-sm font-bold uppercase tracking-widest text-kenya-green">Care Bora Telehealth</p>
+              <h2 className="mt-2 font-display text-2xl sm:text-3xl font-bold text-kenya-dark">
+                See a doctor online, from anywhere in Kenya
+              </h2>
+              <p className="mt-3 text-gray-600 leading-relaxed">
+                Our telehealth platform connects people with clinicians whose practice licences we have checked.
+                Book a video consultation, get a sick-off sheet, arrange a home visit or reach an ambulance line,
+                and pay with M-Pesa.
+              </p>
+            </div>
+            <a
+              href="https://app.carebora.co.ke"
+              className="flex-shrink-0 inline-flex items-center justify-center px-7 py-3.5 rounded-full bg-kenya-green text-white font-bold shadow-lg hover:shadow-kenya-green/40 hover:-translate-y-0.5 transition-all duration-200"
+            >
+              Visit Care Bora Telehealth
+            </a>
+          </div>
+        </div>
+      </section>
+
       {/* ══ IMPACT NUMBERS ═══════════════════════════════════════ */}
       <section className="py-28 bg-kenya-green relative overflow-hidden">
         <div className="absolute inset-0 pattern-dots" />
