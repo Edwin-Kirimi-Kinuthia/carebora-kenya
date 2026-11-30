@@ -26,19 +26,19 @@ function FadeIn({ children, delay = 0, className = "" }: {
 
 const leadership = [
   {
-    name: "Dr. Amina Ochieng",
+    name: "Dr. Mercy Chebet Limo",
     role: "Executive Director & Co-Founder",
-    bio: "Public health physician and community health advocate with 8+ years in health systems strengthening across East Africa. Former WHO consultant.",
+    bio: "Medical doctor with an MBChB from the University of Nairobi and a Diploma in Tropical Medicine & Hygiene from LSHTM. Brings experience in clinical care, community outreach, and vaccine confidence across East Africa.",
     img: "https://images.unsplash.com/photo-1563132337-f159f484226c?w=600&h=500&fit=crop&crop=faces&q=80",
-    badge: "Founder",
+    badge: "Co-Founder",
     badgeColor: "bg-kenya-gold text-white",
   },
   {
-    name: "Samuel Kiprotich",
-    role: "Director of Programs",
-    bio: "Youth development specialist with deep expertise in community mobilization and health education. MSc Public Health, University of Nairobi.",
-    img: "https://images.unsplash.com/photo-1614023342667-6f060e9d1e04?w=600&h=500&fit=crop&crop=faces&q=80",
-    badge: "Co-Founder",
+    name: "Edwin Kirimi Kinuthia",
+    role: "Founder and Director of Programs",
+    bio: "Founder of Care Bora Kenya, leading the organization's programs to advance community health and health equity across Kenya.",
+    img: "/team/edwin-kirimi-kinuthia.jpeg",
+    badge: "Founder",
     badgeColor: "bg-kenya-green text-white",
   },
   {
