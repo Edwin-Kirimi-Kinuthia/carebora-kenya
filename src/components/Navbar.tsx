@@ -11,6 +11,7 @@ const navLinks = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
   { href: "/programs", label: "Programs" },
+  { href: "/climate-health", label: "Climate & Health" },
   { href: "/impact", label: "Impact" },
   { href: "/team", label: "Team" },
 ];

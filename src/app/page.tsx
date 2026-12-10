@@ -246,7 +246,7 @@ export default function Home() {
             className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full glass text-emerald-200 text-sm font-semibold mb-8"
           >
             <span className="w-2 h-2 rounded-full bg-kenya-gold animate-pulse" />
-            Youth-Led · Non-Profit · Nairobi, Kenya
+            New Flagship Project · Climate &amp; Health Resilience
           </motion.div>
 
           {/* Headline */}
@@ -256,10 +256,10 @@ export default function Home() {
             transition={{ duration: 0.9, delay: 0.4, ease: [0.21, 0.45, 0.15, 1.0] }}
             className="font-display text-5xl sm:text-6xl lg:text-7xl xl:text-8xl font-bold text-white leading-[1.05] tracking-tight mb-6"
           >
-            Advancing{" "}
-            <span className="text-gradient-gold">Health,</span>
+            Healthy{" "}
+            <span className="text-gradient-gold">Children,</span>
             <br />
-            Empowering{" "}
+            Climate-Ready{" "}
             <span className="relative inline-block">
               <span className="text-emerald-300">Communities.</span>
               <motion.div
@@ -278,8 +278,10 @@ export default function Home() {
             transition={{ duration: 0.7, delay: 0.7 }}
             className="text-lg sm:text-xl text-emerald-100/90 max-w-2xl mx-auto mb-10 leading-relaxed"
           >
-            Care Bora Kenya is a youth-led non-profit improving health outcomes through
-            education, research, advocacy, and community-based interventions across Kenya.
+            Droughts and floods are making Kenya&apos;s children sick and hungry. Our research team&apos;s
+            main focus is now a youth-led early-warning system that combines local weather and climate
+            data with community health data, so that marginalised communities can act on
+            climate-sensitive disease and malnutrition before they strike.
           </motion.p>
 
           {/* CTAs */}
@@ -290,18 +292,18 @@ export default function Home() {
             className="flex flex-col sm:flex-row gap-4 justify-center"
           >
             <Link
-              href="/programs"
+              href="/climate-health"
               className="group px-8 py-4 rounded-full bg-kenya-gold hover:bg-amber-500 text-white font-bold text-lg shadow-2xl shadow-kenya-gold/30 hover:shadow-kenya-gold/50 transition-all duration-300 hover:-translate-y-1 flex items-center justify-center gap-2"
             >
-              Explore Programs
+              Our Climate &amp; Health Programme
               <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </Link>
-            <Link
-              href="/about"
+            <a
+              href="#ai-tools"
               className="px-8 py-4 rounded-full border-2 border-white/40 text-white font-bold text-lg hover:bg-white/10 hover:border-white/70 transition-all duration-300 hover:-translate-y-1"
             >
-              Learn Our Story
-            </Link>
+              See Our AI at Work
+            </a>
           </motion.div>
 
           {/* WHO tag */}
@@ -352,6 +354,67 @@ export default function Home() {
         </motion.div>
       </section>
 
+      {/* ══ AI TOOLS (10 Dec 2026: climate first, then the AI) ════ */}
+      <section id="ai-tools" className="py-24 bg-kenya-dark relative overflow-hidden scroll-mt-20">
+        <div className="absolute -top-20 right-0 w-96 h-96 rounded-full bg-kenya-green/20 blur-[120px]" />
+        <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <FadeIn className="text-center mb-12">
+            <span className="inline-block px-4 py-1.5 rounded-full bg-white/10 text-kenya-gold text-sm font-bold uppercase tracking-widest mb-4">
+              Already built · Try it now
+            </span>
+            <h2 className="font-display text-3xl lg:text-5xl font-bold text-white">
+              How our AI will power the project
+            </h2>
+            <p className="mt-5 text-emerald-100/90 max-w-3xl mx-auto leading-relaxed">
+              When the early-warning model flags a community at risk, youth champions and health workers
+              act through the AI tools we have already built: a child is checked for danger signs, a
+              clinician reviews and replies, and the health worker treats from the national guidelines.
+            </p>
+          </FadeIn>
+          <div className="grid md:grid-cols-3 gap-6">
+            {[
+              {
+                title: "Ask a clinician (beta)",
+                desc: "Describe a health problem in a chat. Fixed triage rules flag danger signs at once, and a clinician reviews every conversation and replies.",
+                href: "https://app.carebora.co.ke/ask-a-clinician",
+                cta: "Try the chat",
+              },
+              {
+                title: "Clinical decision support (beta)",
+                desc: "Triage, tests and treatment plans for health workers, every rule traced to Kenya's national guidelines and reviewed by our clinicians.",
+                href: "https://app.carebora.co.ke/decision-support",
+                cta: "Try decision support",
+              },
+              {
+                title: "Care Bora Telehealth",
+                desc: "Live today: video consultations with licensed clinicians, home visits, sick-off sheets and ambulance access.",
+                href: "https://app.carebora.co.ke",
+                cta: "Open Telehealth",
+              },
+            ].map((t, i) => (
+              <FadeIn key={t.title} delay={i * 0.1}>
+                <div className="h-full rounded-2xl bg-white/5 border border-white/10 p-7 flex flex-col">
+                  <h3 className="font-display text-xl font-bold text-white mb-2">{t.title}</h3>
+                  <p className="text-emerald-100/80 text-sm leading-relaxed flex-1">{t.desc}</p>
+                  <a
+                    href={t.href}
+                    target="_blank"
+                    rel="noopener"
+                    className="mt-5 inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-kenya-gold hover:bg-amber-500 text-white font-bold self-start transition-all"
+                  >
+                    {t.cta} <ArrowRight className="w-4 h-4" />
+                  </a>
+                </div>
+              </FadeIn>
+            ))}
+          </div>
+          <p className="mt-8 text-center text-emerald-100/60 text-sm">
+            Beta tools: sign in with a free Care Bora account, and use made-up test patients only.{" "}
+            <Link href="/climate-health" className="underline text-kenya-gold">See the full walk-through</Link>
+          </p>
+        </div>
+      </section>
+
       {/* ══ ABOUT PREVIEW ════════════════════════════════════════ */}
       <section className="py-28 bg-white overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -385,7 +448,7 @@ export default function Home() {
                   },
                   {
                     label: "Our Mission",
-                    text: "To improve health outcomes and community well-being through health education, disease prevention, research, advocacy, youth leadership, and innovative community-based interventions.",
+                    text: "To improve health outcomes, community well-being and resilience to the health effects of climate change through health education, disease prevention, research, advocacy, youth leadership, and innovative community-based interventions.",
                     border: "border-kenya-gold",
                     bg: "bg-kenya-gold-light",
                   },

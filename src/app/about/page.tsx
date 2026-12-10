@@ -190,7 +190,7 @@ export default function AboutPage() {
                 iconColor: "text-kenya-green",
                 label: "Mission",
                 title: "Improving Health Outcomes",
-                text: "To improve health outcomes and community well-being through health education, disease prevention, research, advocacy, youth leadership, and innovative community-based interventions across Kenya.",
+                text: "To improve health outcomes, community well-being and resilience to the health effects of climate change through health education, disease prevention, research, advocacy, youth leadership, and innovative community-based interventions across Kenya.",
               },
               {
                 icon: Shield,

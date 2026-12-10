@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const runtime = "edge";
-export const alt = "Care Bora Kenya — Advancing Health, Empowering Communities";
+export const alt = "Care Bora Kenya — Healthy Children, Climate-Ready Communities";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -106,7 +106,7 @@ export default function OGImage() {
             lineHeight: 1.4,
           }}
         >
-          Advancing Health · Promoting Equity · Empowering Communities
+          Healthy Children · Climate-Ready Communities
         </div>
 
         {/* Bottom domain */}

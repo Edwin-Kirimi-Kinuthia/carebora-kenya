@@ -22,11 +22,11 @@ export const metadata: Metadata = {
   metadataBase: new URL(BASE),
 
   title: {
-    default: "Care Bora Kenya | Advancing Health, Empowering Communities",
+    default: "Care Bora Kenya | Healthy Children, Climate-Ready Communities",
     template: "%s | Care Bora Kenya",
   },
   description:
-    "Care Bora Kenya is a youth-led non-profit organization dedicated to advancing health, promoting equity, and empowering communities through innovative, evidence-based interventions across all 47 counties of Kenya.",
+    "Care Bora Kenya is a youth-led non-profit protecting children and young people from the health effects of climate change, with a youth-led early-warning programme for climate-sensitive disease and malnutrition, and AI health tools already in use.",
   keywords: [
     "Care Bora Kenya",
     "health Kenya",
@@ -54,25 +54,25 @@ export const metadata: Metadata = {
     type: "website",
     url: BASE,
     siteName: "Care Bora Kenya",
-    title: "Care Bora Kenya | Advancing Health, Empowering Communities",
+    title: "Care Bora Kenya | Healthy Children, Climate-Ready Communities",
     description:
-      "Youth-led non-profit advancing health equity and empowering communities across all 47 counties of Kenya.",
+      "Youth-led non-profit building climate and health resilience for children and young people in Kenya.",
     locale: "en_KE",
     images: [
       {
         url: "/opengraph-image",
         width: 1200,
         height: 630,
-        alt: "Care Bora Kenya — Advancing Health, Empowering Communities",
+        alt: "Care Bora Kenya — Healthy Children, Climate-Ready Communities",
       },
     ],
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "Care Bora Kenya | Advancing Health, Empowering Communities",
+    title: "Care Bora Kenya | Healthy Children, Climate-Ready Communities",
     description:
-      "Youth-led non-profit advancing health equity and empowering communities across Kenya.",
+      "Youth-led non-profit building climate and health resilience for children and young people in Kenya.",
     images: ["/opengraph-image"],
   },
 

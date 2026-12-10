@@ -5,7 +5,7 @@ import { motion, useInView, AnimatePresence } from "framer-motion";
 import Link from "next/link";
 import {
   Heart, Microscope, Star, Globe2, AlertTriangle,
-  ArrowRight, ChevronDown, CheckCircle, Users, BookOpen, Stethoscope, Activity, Shield
+  ArrowRight, ChevronDown, CheckCircle, Users, BookOpen, Stethoscope, Activity, Shield, CloudRain
 } from "lucide-react";
 
 function FadeIn({ children, delay = 0, className = "" }: {
@@ -70,7 +70,7 @@ const pillars = [
     title: "Research & Innovation",
     tagline: "Evidence-based solutions for lasting impact",
     description:
-      "We conduct rigorous community-based research and develop digital health innovations to strengthen health systems and inform policy at local, national, and international levels.",
+      "We conduct rigorous community-based research and develop digital health innovations to strengthen health systems and inform policy at local, national, and international levels. Our current main focus is our flagship Climate & Health Resilience project: an early-warning system for climate-sensitive disease and child malnutrition.",
     programs: [
       {
         icon: BookOpen,
@@ -162,11 +162,18 @@ const pillars = [
     lightBg: "bg-rose-50",
     iconColor: "text-rose-600",
     borderColor: "border-rose-400",
-    title: "Emergency & Humanitarian Health",
+    title: "Climate, Emergency & Humanitarian Health",
     tagline: "Prepared, resilient, and ready to respond",
     description:
-      "We prepare communities to respond rapidly to health emergencies and build long-term resilience through training, resources, and community-level preparedness systems.",
+      "We help communities anticipate and withstand the health effects of climate change and other emergencies, through early warning, training, resources, and community-level preparedness systems.",
     programs: [
+      {
+        icon: CloudRain,
+        title: "Climate & Health Early Warning (flagship project)",
+        desc: "Local weather and climate data combined with youth-collected community health data, to act on climate-sensitive disease and child malnutrition before they peak.",
+        href: "/climate-health",
+        cta: "See the programme",
+      },
       {
         icon: AlertTriangle,
         title: "Outbreak Preparedness & Response",
