@@ -236,7 +236,7 @@ export default function Home() {
 
         <motion.div
           style={{ opacity: heroOpacity }}
-          className="relative z-10 max-w-5xl mx-auto px-4 text-center pt-24 pb-56"
+          className="relative z-10 max-w-5xl mx-auto px-4 text-center pt-28 pb-10 lg:pt-24 lg:pb-56"
         >
           {/* Badge */}
           <motion.div
@@ -293,33 +293,23 @@ export default function Home() {
           >
             <Link
               href="/climate-health"
-              className="group px-8 py-4 rounded-full bg-kenya-gold hover:bg-amber-500 text-white font-bold text-lg shadow-2xl shadow-kenya-gold/30 hover:shadow-kenya-gold/50 transition-all duration-300 hover:-translate-y-1 flex items-center justify-center gap-2"
+              className="group px-6 py-3.5 text-base sm:px-8 sm:py-4 sm:text-lg rounded-full bg-kenya-gold hover:bg-amber-500 text-white font-bold shadow-2xl shadow-kenya-gold/30 hover:shadow-kenya-gold/50 transition-all duration-300 hover:-translate-y-1 flex items-center justify-center gap-2"
             >
               Our Climate &amp; Health Programme
               <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </Link>
             <a
               href="#ai-tools"
-              className="px-8 py-4 rounded-full border-2 border-white/40 text-white font-bold text-lg hover:bg-white/10 hover:border-white/70 transition-all duration-300 hover:-translate-y-1"
+              className="px-6 py-3.5 text-base sm:px-8 sm:py-4 sm:text-lg rounded-full border-2 border-white/40 text-white font-bold hover:bg-white/10 hover:border-white/70 transition-all duration-300 hover:-translate-y-1"
             >
               See Our AI at Work
             </a>
           </motion.div>
 
-          {/* WHO tag */}
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ delay: 1.3, duration: 0.6 }}
-            className="mt-10 inline-flex items-center gap-3 px-5 py-3 rounded-full glass text-sm text-emerald-200"
-          >
-            <Globe2 className="w-4 h-4 text-kenya-gold flex-shrink-0" />
-            Positioning for WHO Youth Council &amp; Global Health Partnerships
-          </motion.div>
         </motion.div>
 
         {/* Hero stats overlay */}
-        <div className="absolute bottom-0 inset-x-0 pb-10">
+        <div className="relative z-10 w-full pb-12 lg:absolute lg:bottom-0 lg:inset-x-0 lg:pb-10">
           <div className="max-w-5xl mx-auto px-4 grid grid-cols-2 sm:grid-cols-4 gap-4">
             {[
               { value: 47, suffix: "", label: "Counties Reached", icon: Globe2 },
@@ -348,7 +338,7 @@ export default function Home() {
         <motion.div
           animate={{ y: [0, 10, 0] }}
           transition={{ duration: 1.8, repeat: Infinity, ease: "easeInOut" }}
-          className="absolute bottom-[200px] left-1/2 -translate-x-1/2 text-white/30"
+          className="hidden lg:block absolute bottom-[200px] left-1/2 -translate-x-1/2 text-white/30"
         >
           <ChevronDown className="w-7 h-7" />
         </motion.div>
@@ -442,7 +432,7 @@ export default function Home() {
                 {[
                   {
                     label: "Our Vision",
-                    text: "A healthy, empowered, and equitable Kenya where every individual has access to quality healthcare, information, and opportunities to thrive.",
+                    text: "A healthy, empowered, and equitable Kenya where every child and young person has access to quality healthcare and information, and every community can withstand the health effects of climate change.",
                     border: "border-kenya-green",
                     bg: "bg-kenya-green-light",
                   },

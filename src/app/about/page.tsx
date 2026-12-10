@@ -181,7 +181,7 @@ export default function AboutPage() {
                 iconColor: "text-blue-600",
                 label: "Vision",
                 title: "A Healthy, Equitable Kenya",
-                text: "A healthy, empowered, and equitable Kenya where every individual has access to quality healthcare, health information, and opportunities to thrive. Inspired by public-health principles of health promotion, prevention, equity, and community empowerment.",
+                text: "A healthy, empowered, and equitable Kenya where every child and young person has access to quality healthcare and information, and every community can withstand the health effects of climate change. Inspired by public-health principles of health promotion, prevention, equity, and community empowerment.",
               },
               {
                 icon: Target,

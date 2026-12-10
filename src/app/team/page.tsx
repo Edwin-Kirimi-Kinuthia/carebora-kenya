@@ -129,10 +129,10 @@ export default function TeamPage() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.6 }}
-            className="flex justify-center gap-8 mt-10"
+            className="flex flex-wrap justify-center gap-x-8 gap-y-3 mt-10"
           >
             {values_team.map(({ icon: Icon, text }) => (
-              <div key={text} className="flex items-center gap-2 text-emerald-200 text-sm">
+              <div key={text} className="flex items-center justify-center gap-2 text-emerald-200 text-sm text-center">
                 <Icon className="w-4 h-4 text-kenya-gold" />
                 {text}
               </div>

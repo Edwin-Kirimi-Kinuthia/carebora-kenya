@@ -76,7 +76,7 @@ export default function Navbar() {
           </Link>
 
           {/* Desktop Nav */}
-          <nav className="hidden md:flex items-center gap-1">
+          <nav className="hidden lg:flex items-center gap-1">
             {navLinks.map((link) => {
               const active = pathname === link.href;
               return (
@@ -126,7 +126,7 @@ export default function Navbar() {
           {/* Mobile toggle */}
           <button
             onClick={() => setOpen(!open)}
-            className={`md:hidden p-2 rounded-lg transition-colors ${
+            className={`lg:hidden p-2 rounded-lg transition-colors ${
               scrolled || !isHome
                 ? "text-kenya-dark hover:bg-gray-100"
                 : "text-white hover:bg-white/10"
@@ -146,7 +146,7 @@ export default function Navbar() {
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.25 }}
-            className="md:hidden overflow-hidden bg-white border-t border-gray-100 shadow-xl"
+            className="lg:hidden overflow-hidden bg-white border-t border-gray-100 shadow-xl"
           >
             <nav className="px-4 py-5 space-y-1">
               {navLinks.map((link) => (
